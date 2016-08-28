@@ -4,6 +4,7 @@
 Isosim is ISO8583 simulator developed using Go programming language. The simulator is accessed using a web interface. _The web interface is currently only tested on chrome browser. _
 
 Isosim provides the ability to -
+
 1. Define an ISO8583 specification (layout of messages including field definitions)
 2. Define ISO8583 servers (listeners)
 3. Ability to define behaviour of such servers i.e behaviour to respond to incoming ISO8583 Messages
@@ -13,5 +14,17 @@ Isosim provides the ability to -
 ## Defining Specs
 The ISO8583 specifications are currently defined in a text file manually (Please see an example here - [specs/isoSpecs.spec](https://github.com/rkbalgi/isosim/tree/master/specs) )
 
+
+
+
+
 ## Define Servers
-Servers are managed by using the url - http://host:port/iso/v0/server. 
+Servers are managed by using the url - http://host:port/iso/v0/server -
+
+1. Start by providing a server name, port (for listening), a mli type, a predefined spec
+1. Add a message selector (+ Msg Selector). Here you select what message to use based on how a message starts (Example - MTI - 1100 for Auth, 1420 for reversal etc). Please note that the field value should be hex bytes (Example - 31313030 for 1100 if the encoding used is ASCII or 1100 if BINARY/BCD)
+2. Within a message selector, add processing conditions that will define a "field to value condition" which will determine how the message will be responded to - Example - If amount equals 100 then set action code= 100
+3. Comparison conditions as of date include 'Equals' which is the comparison of raw string value of field i.e string comparison for ASCII/EDCDIC or raw binary strings for BINARY/BCD fields
+4. Other comparisons are useful for integer fields like amount (Equals,GreaterThan,LessThan) etc
+5. Save the spec with a name which will then appear under the "Server Def" when you load a spec
+
