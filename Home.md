@@ -12,7 +12,7 @@ Isosim provides the ability to -
 5. Build and send transactions to ISO servers
 
 ## Define Spec
-The ISO8583 specifications are currently defined in a text file manually (Please see an example here - [specs/isoSpecs.spec](../../specs/isoSpecs.spec) )
+The ISO8583 specifications are currently defined in a text file manually (Please see an example here - [specs/isoSpecs.spec](../isosim/specs/isoSpecs.spec) )
 
 
 
