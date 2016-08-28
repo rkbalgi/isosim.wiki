@@ -12,13 +12,13 @@ Isosim provides the ability to -
 5. Build and send transactions to ISO servers
 
 ## Define Spec
-The ISO8583 specifications are currently defined in a text file manually (Please see an example here - [specs/isoSpecs.spec](../specs/isoSpecs.spec) )
+The ISO8583 specifications are currently defined in a text file manually (Please see an example here - [specs/isoSpecs.spec](../../specs/isoSpecs.spec) )
 
 
 
 
 
-## Define Servers
+## Define Server
 Servers are managed by using the url - http://host:port/iso/v0/server -
 
 1. Start by providing a server name, port (for listening), a mli type, a predefined spec
@@ -28,7 +28,7 @@ Servers are managed by using the url - http://host:port/iso/v0/server -
 4. Other comparisons are useful for integer fields like amount (Equals,GreaterThan,LessThan) etc
 5. Save the spec with a name which will then appear under the "Server Def" when you later want to load and start a server
 
-Example Below -
+For a more detailed example, please see this page. 
 
 
 
@@ -56,7 +56,7 @@ You can use the 'Show Active Servers' button to bring up a list of all listeners
 3. Now click the 'Load Template' to load up the layout
 4. On the layout, populate the message fields and click the 'Send Message' button
 
-You can optionally save the message if in future you want to resend the message.
+You can optionally save the message if in future you want to resend the message. Here's how you do it - 
 
 1. Click the 'Save Message' button, provide a name and save the message
 2. You can then use the 'Load Message' button to load up a saved message (Please ensure that you have the right spec and spec message selected before you use 'Load' option)
