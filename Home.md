@@ -12,7 +12,7 @@ Isosim provides the ability to -
 5. Build and send transactions to ISO servers
 
 ## Define Spec
-The ISO8583 specifications are currently defined in a text file manually (Please see an example here - [specs/isoSpecs.spec](../isosim/specs/isoSpecs.spec) )
+The ISO8583 specifications are currently defined in a text file manually (Please see an example here - [specs/isoSpecs.spec](../specs/isoSpecs.spec) )
 
 
 
@@ -28,7 +28,7 @@ Servers are managed by using the url - http://host:port/iso/v0/server -
 4. Other comparisons are useful for integer fields like amount (Equals,GreaterThan,LessThan) etc
 5. Save the spec with a name which will then appear under the "Server Def" when you later want to load and start a server
 
-For a more detailed example, please see this page. 
+For a more detailed example, please see [here](./define_server)page. 
 
 
 
