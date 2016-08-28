@@ -1,4 +1,4 @@
-# Welcome to the isosim wiki!
+# Welcome to the IsoSim wiki!
 ---
 
 Isosim is ISO8583 simulator developed using Go programming language. The simulator is accessed using a web interface. _The web interface is currently only tested on chrome browser. _
@@ -11,7 +11,7 @@ Isosim provides the ability to -
 4. Start and Stop servers
 5. Build and send transactions to ISO servers
 
-## Defining Specs
+## Define Spec
 The ISO8583 specifications are currently defined in a text file manually (Please see an example here - [specs/isoSpecs.spec](https://github.com/rkbalgi/isosim/tree/master/specs) )
 
 
@@ -26,5 +26,27 @@ Servers are managed by using the url - http://host:port/iso/v0/server -
 2. Within a message selector, add processing conditions that will define a "field to value condition" which will determine how the message will be responded to - Example - If amount equals 100 then set action code= 100
 3. Comparison conditions as of date include 'Equals' which is the comparison of raw string value of field i.e string comparison for ASCII/EDCDIC or raw binary strings for BINARY/BCD fields
 4. Other comparisons are useful for integer fields like amount (Equals,GreaterThan,LessThan) etc
-5. Save the spec with a name which will then appear under the "Server Def" when you load a spec
+5. Save the spec with a name which will then appear under the "Server Def" when you later want to load and start a server
 
+Example Below -
+
+
+
+<p>
+ Tip: You can use the 'Any' comparator as a default condition which can appear last in the list of processing conditions. Processing conditions are processed in the order they appear and  so, if 'Any' appears at the start then all other processing conditions are ignored.
+</p>
+
+## Start Server
+To start a server -
+
+1. Select a spec from the drop down
+2. Use the 'Fetch All' button to load all the available definitions
+3. Use 'Load Definition' to load the definition
+4. Use the 'Start' button to start the server
+
+Note: You can optionally change the 'Server Port' incase you want to use a different port than the one you used when defining the server
+
+## Stop Server
+You can use the 'Show Active Servers' button to bring up a list of all listeners. You can then use the 'Stop' button to stop the server (Please note that this will not stop any previously connected clients)
+
+## Build and Send Message
