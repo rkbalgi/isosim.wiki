@@ -6,3 +6,6 @@ This server will only respond to messages of MTI 1100 (Authorization) messages i
 * For messages where amount equals 400, the server will respond with a action code 000 and approval code ISO123
 * For messages where amount is less than 600, the server will respond with action code 100 (Please note that conditions are processed in order, so if amount = 400, the condition amount < 600 is not evaluated)
 * The 'Any' condition is a default condition which will respond with action code 200 when there are no other matches - Please note that Amount field has to be present in the message
+
+
+![Define ISO Server](https://github.com/rkbalgi/isosim/tree/master/docs/images/def_server.png)
