@@ -61,6 +61,6 @@ You can optionally save the message if in future you want to resend the message.
 1. Click the 'Save Message' button, provide a name and save the message
 2. You can then use the 'Load Message' button to load up a saved message (Please ensure that you have the right spec and spec message selected before you use 'Load' option)
 
-You can see some images at this [page](./build_and_send)
+You can see some images at this [page](Build-and-Send-Message)
 
 
