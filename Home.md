@@ -1,7 +1,7 @@
 # Welcome to the IsoSim wiki!
 ---
 
-Isosim is ISO8583 simulator developed using Go programming language. The simulator is accessed using a web interface. _The web interface is currently only tested on chrome browser. _
+Isosim is ISO8583 simulator developed using Go programming language. The simulator is accessed using a web interface.   **Please note that the web interface is has only been tested on the chrome browser. **  
 
 Isosim provides the ability to -
 
@@ -33,7 +33,7 @@ For a more detailed example, please see [here](./Define-Server) page.
 
 
 <p>
- Tip: You can use the 'Any' comparator as a default condition which can appear last in the list of processing conditions. Processing conditions are processed in the order they appear and  so, if 'Any' appears at the start then all other processing conditions are ignored.
+**Tip**: You can use the 'Any' comparator as a default condition which can appear last in the list of processing conditions. Processing conditions are processed in the order they appear and  so, if 'Any' appears at the start then all other processing conditions are ignored.
 </p>
 
 ## Start Server
