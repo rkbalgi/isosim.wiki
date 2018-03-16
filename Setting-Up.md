@@ -48,6 +48,9 @@ Spec Message = 1100
 -->  Field : Action Code                              - Id: 25 - Length: 03; Encoding: ASCII
 </pre>
 
+
+The page [http://localhost:8080/iso/home](http://localhost:8080/iso/home) should be accessible via browser
+
 My environment is as below -
 <pre>
 rkbalgi@xenial:~/work/isosim/src/github.com/rkbalgi/isosim$ uname -a Linux xenial 4.13.0-36-generic #40~16.04.1-Ubuntu SMP Fri Feb 16 23:25:58 UTC 2018 x86_64 x86_64 x86_64 GNU/Linux`
