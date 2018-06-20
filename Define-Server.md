@@ -8,4 +8,4 @@ This server will only respond to messages of MTI 1100 (Authorization) messages i
 * The 'Any' condition is a default condition which will respond with action code 200 when there are no other matches - Please note that Amount field has to be present in the message
 
 
-![Define ISO Server](https://github.com/rkbalgi/isosim/tree/master/docs/images/def_server.png)
+![Define ISO Server](https://github.com/rkbalgi/isosim/blob/master/docs/images/def_server.png)
