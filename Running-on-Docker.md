@@ -1,4 +1,6 @@
-ISOSIM is now available docker image is now available at [docker.io/rkbalgi/isosim](http://docker.io/rkbalgi/isosim)
+ISOSIM is now available docker image is now available at [https://hub.docker.com/r/rkbalgi/isosim](https://hub.docker.com/r/rkbalgi/isosim)
+
+Just do a `docker pull rkbalgi/isosim` to pull the image
 
 The http port can be passed as a ENV variable HTTP_PORT (default is 8080)
 
