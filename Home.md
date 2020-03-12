@@ -17,9 +17,8 @@ The ISO8583 specifications are currently defined in a text file manually (Please
 
 
 
-
 ## Define Server
-Servers are managed by using the url - http://host:port/iso/v0/server -
+Servers are managed by using the url - http://localhost:8080/iso/v0/server -
 
 1. Start by providing a server name, port (for listening), a mli type, a predefined spec
 1. Add a message selector (+ Msg Selector). Here you select what message to use based on how a message starts (Example - MTI - 1100 for Auth, 1420 for reversal etc). Please note that the field value should be hex bytes (Example - 31313030 for 1100 if the encoding used is ASCII or 1100 if BINARY/BCD)
@@ -32,9 +31,8 @@ For a more detailed example, please see [here](./Define-Server) page.
 
 
 
-<p>
-**Tip**: You can use the 'Any' comparator as a default condition which can appear last in the list of processing conditions. Processing conditions are processed in the order they appear and  so, if 'Any' appears at the start then all other processing conditions are ignored.
-</p>
+> **Tip**: You can use the 'Any' comparator as a default condition which can appear last in the list of processing conditions. Processing conditions are processed in the order they appear and  so, if 'Any' appears at the start then all other processing conditions are ignored.
+>
 
 ## Start Server
 To start a server -
