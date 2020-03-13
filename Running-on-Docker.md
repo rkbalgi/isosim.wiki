@@ -11,4 +11,4 @@ The following volumes can be passed to your docker run command -
 
 Once done, you should be able to run using the below docker command
 
-> docker run -d -p 8080:8080 docker.io/rkbalgi/isosim/latest
+> docker run -d -p 8080:8080 isosim:latest
