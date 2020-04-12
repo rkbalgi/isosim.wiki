@@ -1,4 +1,4 @@
-#Define Server
+# Define an ISO8583 Server
 In this below example we define a server 'MyTestIsoServer' using spec 'Iso8583-MiniSpec' which will listen at port 5656.
 This server will only respond to messages of MTI 1100 (Authorization) messages i.e first four bytes equal '\x31313030'
 (You can further add more message selectors for 1420, 1200 etc)
@@ -9,3 +9,4 @@ This server will only respond to messages of MTI 1100 (Authorization) messages i
 
 
 ![Define ISO Server](https://github.com/rkbalgi/isosim/blob/master/docs/images/def_server.png)
+
