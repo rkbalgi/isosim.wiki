@@ -1,4 +1,4 @@
-Starting v0.7 (release/2020.04), you can start standalone ISO servers by just using the server definition file created from the UI  -
+You can start standalone ISO servers by just using the server definition file created from the UI  -
 
 <pre>
 cd isosim\cmd\isoserver
