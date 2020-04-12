@@ -4,3 +4,6 @@ You can define constraints on the field (see iso_spec.yaml for an example). The 
 - Content for BINARY/BCD fields
 
 
+![](http://rkbalgi.github.io/images/isosim/Field_Validations.png)
+
+
