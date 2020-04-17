@@ -1,0 +1,1 @@
+#https://neapay.com/online-tools/bitmap-fields-decoder.html
