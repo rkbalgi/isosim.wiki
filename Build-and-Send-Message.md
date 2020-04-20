@@ -1,4 +1,4 @@
-Below is a gif that describes the process of building and sending a message using isosim.
+This screencast describes the process of building and sending a message using IsoSim.
 
-![Build and send ISO message](https://github.com/rkbalgi/isosim/blob/master/docs/images/build_send.gif)
+Watch this screencast - [https://youtu.be/vSRZ_nzU-Jg](https://youtu.be/vSRZ_nzU-Jg)
 
