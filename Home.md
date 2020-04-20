@@ -49,15 +49,15 @@ You can use the 'Show Active Servers' button to bring up a list of all listeners
 
 ## Build and Send Message
 
-1. To build and send a message, use the http://host:port/iso/home url. 
+1. To build and send a message, use the http://host:port url. 
 2. On this page, select a spec, a spec message, MLI, a target host and a port
 3. Now click the 'Load Template' to load up the layout
 4. On the layout, populate the message fields and click the 'Send Message' button
 
 You can optionally save the message if in future you want to resend the message. Here's how you do it - 
 
-1. Click the 'Save Message' button, provide a name and save the message
-2. You can then use the 'Load Message' button to load up a saved message (Please ensure that you have the right spec and spec message selected before you use 'Load' option)
+1. Click the 'Save' button, provide a name and save the message
+2. You can then use the 'Load' button to load up a saved message
 
 You can see some images at this [page](Build-and-Send-Message)
 
