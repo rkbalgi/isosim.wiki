@@ -1,3 +1,5 @@
+>The current Isosim API's  don't follow any particular standard (and are pretty ugly :)). I'l hopefully clean them up and make them standards based like [OpenAPI](https://github.com/OAI/OpenAPI-Specification/)
+
 # A set of web api's exposed by isosim for external consumers
 
 ## Parse Trace API
