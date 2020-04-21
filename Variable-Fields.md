@@ -1,7 +1,7 @@
 ## Handling of Variable Fields
 Variable fields come in lot of varieties, typical ones like 
 - LLVAR - where there are 2 bytes for the length indicator
-- LLLVar - Where there are 3 bytes for the length indicator
+- LLLVAR - Where there are 3 bytes for the length indicator
 
 ## Special case for BCD fields -
 In case of LLLVAR, where the length indicator encoding is BCD, the general interpretation is to have 3 effective digits with a 0 prepended so that it sits on a two byte boundary.
