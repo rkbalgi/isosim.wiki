@@ -23,6 +23,7 @@ When data_encoding is BINARY and length_indicator_multiplier is 2, the field is 
                 length_indicator_multiplier: 2
                 length_indicator_encoding: BCD
                 data_encoding: BINARY
+                padding: LEADING_F
                 position: 14
 
 
