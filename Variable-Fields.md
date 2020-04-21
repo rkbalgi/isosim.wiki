@@ -11,7 +11,7 @@ For example, consider a LLVAR field with BCD encoding for length indiciator havi
 
 When data_encoding is BINARY and length_indicator_multiplier is 2, the field is treated as a special BCD type field with an padding of trailing F or leading 0. So if either of those padding nibbles (half-bytes) are present, they are not accounted for in the final tally of digits
 ### Example - 
->Field Value = 765467654567655F
+>Given a field wit value of 765467654567655F :
 >The effective digits are only 15 (F is a padding) and so the computed length indicator
 >in this case will be 0015 (if len encoding is BCD), 3135 (if len encoding is ascii), F1F5 (if len encoding is ebcdic) 000F (if len encoding is BINARY)
 
