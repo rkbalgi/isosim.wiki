@@ -1,1 +1,2 @@
+- https://www.eftlab.com/tutorials/bp-tools-cryptographic-calculator-payments-menu/
 - https://neapay.com/online-tools/bitmap-fields-decoder.html
