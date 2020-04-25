@@ -42,7 +42,7 @@ To start a server -
 3. Use 'Load Definition' to load the definition
 4. Use the 'Start' button to start the server
 
-Note: You can optionally change the 'Server Port' incase you want to use a different port than the one you used when defining the server
+>Note: You can optionally change the 'Server Port' and the 'MLI Type' incase you want to use a different values than the >ones you used when defining the server
 
 ## Stop Server
 You can use the 'Show Active Servers' button to bring up a list of all listeners. You can then use the 'Stop' button to stop the server (Please note that this will not stop any previously connected clients)
