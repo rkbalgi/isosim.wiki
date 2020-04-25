@@ -51,7 +51,7 @@ You can use the 'Show Active Servers' button to bring up a list of all listeners
 
 1. To build and send a message, use the http://host:port url. 
 2. On this page, select a spec, a spec message, MLI, a target host and a port
-4. On the layout, populate the message fields and click the 'Send' button
+3. On the layout, populate the message fields and click the 'Send' button
 
 You can optionally save the message if in future you want to resend the message. Here's how you do it - 
 
