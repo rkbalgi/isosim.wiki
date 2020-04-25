@@ -3,27 +3,23 @@ Some demo data for the spec _TestSpec_ has now been included under the testdata 
 ## Start server
 I have also bundled a couple of test servers for the TestSpec, so let's start one of them. Hit the URL - http://192.168.99.100:8080/iso/v0/server (Change the IP to localhost if you're running locally or off docker)
 
+1. Select a Spec
+2. Fetch all saved definitions
+3. Load the definition (You can change the port and MLI type if necessary)
+4. Start the server
 ![](start_server.png)
 
 
+## Build and send a message
+1. Either load a existing message or build a message by hand
+2. Change the IP, Port and MLI (to match what was set on the server)
+3. Hit the 'Send' button
 
+[](launch_app.png)
 
+## Response from Server
+[](server_response.png)
 
-
-## Send Messages to Server
-Now, head to http://192.168.99.100:8080/iso/home from where we will send a couple of messages to the server that we just started.
-Select the TestSpec from the "Specs" dropdown and hit "Load Message" 
-
-![](https://github.com/rkbalgi/isosim/blob/master/docs/images/WikiExample_LoadMessage1.png)
-
-and then select SubFieldsTest_1 from the available messages.
-
-![](https://github.com/rkbalgi/isosim/blob/master/docs/images/WikiExample_LoadMessage2.png)
-
-Now hit "Send Message" and you should now see a response from server like this -
-
-![](https://github.com/rkbalgi/isosim/blob/master/docs/images/WikiExample_ServerResponse.png)
-
-Try changing the value of field "Fixed2_ASCII" to a different number like 123,124,130 etc and see a different value in bit 56 of the response.
+Try changing the value of field "Amount" to a different number like 000000000090, 000000000101 etc and see a different value in bit 38/39 of the response.
 
 
