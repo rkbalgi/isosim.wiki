@@ -58,6 +58,6 @@ You can optionally save the message if in future you want to resend the message.
 1. Click the 'Save' button, provide a name and save the message
 2. You can then use the 'Load' button to load up a saved message
 
-Check this brief [screencast](https://youtu.be/vSRZ_nzU-Jg) or [Demo](Test-Examples.md)
+Check this brief [screencast](https://youtu.be/vSRZ_nzU-Jg) or [Demo](./Test-Examples)
 
 
