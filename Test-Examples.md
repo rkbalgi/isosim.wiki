@@ -15,10 +15,10 @@ I have also bundled a couple of test servers for the TestSpec, so let's start on
 2. Change the IP, Port and MLI (to match what was set on the server)
 3. Hit the 'Send' button
 
-[](launch_app.png)
+![](launch_app.png)
 
 ## Response from Server
-[](server_response.png)
+![](server_response.png)
 
 Try changing the value of field "Amount" to a different number like 000000000090, 000000000101 etc and see a different value in bit 38/39 of the response.
 
