@@ -59,6 +59,6 @@ You can optionally save the message if in future you want to resend the message.
 1. Click the 'Save' button, provide a name and save the message
 2. You can then use the 'Load' button to load up a saved message
 
-You can see some images at this [page](Build-and-Send-Message)
+Check this brief [screencast](https://youtu.be/vSRZ_nzU-Jg)
 
 
