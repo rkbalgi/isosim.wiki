@@ -9,13 +9,20 @@ I have also bundled a couple of test servers for the TestSpec, so let's start on
 4. Start the server
 ![](start_server.png)
 
+## Launch Application
+1. Select a Spec
+2. Select a Message within the Spec
+3. Load a saved message (or build one from scratch)
+
+![](launch_app.png)
 
 ## Build and send a message
 1. Either load a existing message or build a message by hand
 2. Change the IP, Port and MLI (to match what was set on the server)
 3. Hit the 'Send' button
 
-![](launch_app.png)
+![](build_message.png)
+
 
 ## Response from Server
 ![](server_response.png)
