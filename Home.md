@@ -1,7 +1,9 @@
 # Welcome to the IsoSim wiki!
 ---
 
-Isosim is ISO8583 simulator developed using Go programming language. The simulator is accessed using a web interface.   **Please note that the web interface is has only been tested on the chrome browser. **  
+Isosim is ISO8583 simulator developed using Go programming language. The simulator is accessed using a web interface. 
+
+  __Please note that the web interface has been tested only on the chrome browser.__
 
 Isosim provides the ability to -
 
@@ -27,7 +29,7 @@ Servers are managed by using the url - http://localhost:8080/iso/v0/server -
 4. Other comparisons are useful for integer fields like amount (Equals,GreaterThan,LessThan) etc
 5. Save the spec with a name which will then appear under the "Server Def" when you later want to load and start a server
 
-For a more detailed example, please see [here](./Define-Server) page. 
+For a more detailed example, please see [here](./Define-ISO-Server) page. 
 
 
 
@@ -58,6 +60,6 @@ You can optionally save the message if in future you want to resend the message.
 1. Click the 'Save' button, provide a name and save the message
 2. You can then use the 'Load' button to load up a saved message
 
-Check this brief [screencast](https://youtu.be/vSRZ_nzU-Jg)
+Check this brief [screencast](https://youtu.be/vSRZ_nzU-Jg) or [Demo](./Test-Examples)
 
 
