@@ -13,6 +13,8 @@ Up until v0.9.X the connections to the ISO server from API server was transient 
 ```
 You'll need to define header fields per spec. These fields will be parsed and the value resulting from them will be used as a __key__ to fetch a particular message. For instance, in this example above, the value of the __Message Type__ (the first four bytes) field will be used to pick the message.
 
+> Please note that header_fields are part of the actual message also, and so they're parsed twice i.e In this example, Message Type will appear in the header_fields as well as in every message definition.
+
 Further, the message definition itself should have a __header_match__ clause which is simply a list of values that should match the value of the parsed header_fields. Example -
 ```json
     messages:
