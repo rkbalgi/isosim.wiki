@@ -1,5 +1,5 @@
 # UI Hints
-Starting v0.11.0 you can provide field hints so that the UI can auto-populate or render a field in a specific way (like a combo box). All the examples are picked from iso_specs.yaml (Authorization - 1100 message)
+You can provide field hints (from v0.11.0) so that the UI can auto-populate or render a field in a specific way (like a combo box). All the examples are picked from iso_specs.yaml (Authorization - 1100 message)
 
 Currently, the following ui hints are supported -
 1. date_time
