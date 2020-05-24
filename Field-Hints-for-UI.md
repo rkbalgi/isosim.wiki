@@ -5,6 +5,7 @@ Currently, the following ui hints are supported -
 1. date_time
 2. currency_code
 3. country_code
+4. enumerated
 
 ## Date Time 
 
@@ -61,3 +62,23 @@ Currency Code and Country Code are specified with the hint type as "currency_cod
 ```
 
 ![](ui_hints_combo.png)
+
+## Enumerated
+You can also defined you're own custom enumerated type like below -
+
+```yaml:
+              - name: "Merchant Type"
+                id: 19
+                type: Fixed
+                size: 4
+                data_encoding: ASCII
+                hint:
+                  type: "enumerated"
+                  values:
+                    - {value: "5139", description: "5139 - Commercial Footwear"}
+                    - {value: "5172", description: "5172 - Petroleum and Petroleum Products"}
+                    - {value: "5311", description: "5311 - Department Stores"}
+                    - {value: "5411", description: "5411 - Supermarkets"}
+                    - {value: "9311", description: "9311 - Tax Payments"}
+                position: 18
+```
