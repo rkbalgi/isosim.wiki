@@ -5,7 +5,7 @@
 * Specs
   *  [Defining-a-new-ISO-specification](./Defining-a-new-ISO-specification)
   *  [A-note-about-ID's](./A-note-about-ID's)
-    *  Messages
+    *  [Messages](./Messages)
     *  Fields
        * [Working with Fields](Working-with-Fields)
        * [Variable Fields](./Variable-Fields)
