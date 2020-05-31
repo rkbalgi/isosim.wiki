@@ -3,9 +3,12 @@
 Starting v0.12.0 we can now save a request and a response as test case, using the saved response as a reference to compare future responses.
 ## Create Test Case
 You can create a test case after running a message. You now have the option to include the response as a reference by including it as a test case while saving the message 
+
  ![](./tc_create_1.png)
 
+### Modify Test Conditions
 You can edit the TC by selecting different "compare operators" (which will default to Equals)
+
  ![](./tc_create_2.png)
 
 ## Evaluate Test Cases
