@@ -1,4 +1,4 @@
-Iso WebSim is now available docker image is now available at [https://hub.docker.com/r/rkbalgi/isosim](https://hub.docker.com/r/rkbalgi/isosim)
+Iso WebSim is available as a docker image at [https://hub.docker.com/r/rkbalgi/isosim](https://hub.docker.com/r/rkbalgi/isosim)
 
 Just do a `docker pull rkbalgi/isosim:latest` to pull the image
 
@@ -16,6 +16,6 @@ Once done, you should be able to run using the below docker command
 
 ## With SSL
 ```shell
-> docker run -d --name=isosim -e TLS_ENABLED=true -e TLS_CERT_FILE=/etc/isosim/certs/cert.pem -e TLS_KEY_FILE=/etc/isosim/certs/key.pem -p 8080:8080 rkbalgi/isosim:v2020.04-alpha
+> docker run -d --name=isosim -e TLS_ENABLED=true -e TLS_CERT_FILE=/etc/isosim/certs/cert.pem -e TLS_KEY_FILE=/etc/isosim/certs/key.pem -p 8080:8080 rkbalgi/isosim:latest
 
 ```
