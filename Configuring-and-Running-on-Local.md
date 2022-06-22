@@ -22,7 +22,8 @@ rkbalgi@xenial:~/work/isosim/cmd/isosim$ go run isosim.go -http-port 8080 -specs
 
 The page [http://localhost:8080/](http://localhost:8080/) should be accessible via browser
 
-
+## Building with Docker
+`docker buildx build --push --platform=linux/amd64,linux/arm64 --tag rkbalgi/isosim .`
 
 
 
